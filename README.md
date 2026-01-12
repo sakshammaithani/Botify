@@ -43,3 +43,27 @@ cp .env.example .env
 npx prisma migrate dev
 npx prisma generate
 npm run dev
+
+
+
+# dependencies
+node_modules/
+
+# next build output
+.next/
+out/
+
+# env files (never commit these)
+.env
+.env.local
+.env.*.local
+
+# logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db
